@@ -7,6 +7,11 @@ Journal done by Alexandre Godfroy for the CART 470 class surrounding the project
 - [Week 5-6](#week-5-6--oct-8th-to-oct-21st)
 - [Week 7](#week-7)
 - [Week 8](#week-8)
+- [Week 9](#week-9)
+- [Week 10](#week-10)
+- [Week 11](#week-11)
+- [Week 12](#week-12)
+- [Week 13](week-13)
 
 
 ## Week 2 : Sept 16 to Sept 23
