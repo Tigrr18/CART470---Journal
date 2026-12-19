@@ -4,14 +4,14 @@ Journal done by Alexandre Godfroy for the CART 470 class surrounding the project
 - [Week 2](#week-2--sept-16-to-sept-23)
 - [Week 3](#week-3--sept-23-to-sept-30)
 - [Week 4](#week-4--sept-30-to-oct-7th)
-- [Week 5-6](#week-5-6--oct-8th-to-oct-21st)
-- [Week 7](#week-7-october-22nd-to-october-28th)
-- [Week 8](#week-8-october-29th-to-november-4th)
-- [Week 9](#week-9-november-5th-to-november-11th)
-- [Week 10](#week-10-november-12th-to-november-18th)
-- [Week 11](#week-11-november-19th-to-november-25th)
-- [Week 12](#week-12-november-26th-to-december-2nd)
-- [Week 13](#week-13-december-3rd-to-december-9th-and-some-extra-work-the-following-week)
+- [Week 5](#week-5-oct-8th-to-oct-21st)
+- [Week 6](#week-6-october-22nd-to-october-28th)
+- [Week 7](#week-7-october-29th-to-november-4th)
+- [Week 8](#week-8-november-5th-to-november-11th)
+- [Week 9](#week-9-november-12th-to-november-18th)
+- [Week 10](#week-10-november-19th-to-november-25th)
+- [Week 11](#week-18-november-26th-to-december-2nd)
+- [Week 12](#week-12-december-3rd-to-december-9th-and-some-extra-work-the-following-week)
 
 
 ## Week 2 : Sept 16 to Sept 23
@@ -144,7 +144,7 @@ Updating 9cec6a20..2cd4ce7d
 
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
 
-## Week 5-6 : Oct 8th to Oct 21st
+## Week 5: Oct 8th to Oct 21st
 
 ### Weekly meeting recap
 During the class, we had a brief meeting with Sabine, in which we discussed where we were so far, and what direction the project was taking. We established the following:
@@ -183,7 +183,7 @@ The Godot Web gallery would be the "accessible" option, which would most probabl
 
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
 
-## Week 7: October 22nd to October 28th
+## Week 6: October 22nd to October 28th
 
 ### Work done this week
 
@@ -198,7 +198,7 @@ Nadia and I will plan out the different features we want to add to the Unreal En
 - How we want the scenery to look like
 - Any visual effects/flourish
 
-## Week 8: October 29th to November 4th
+## Week 7: October 29th to November 4th
 
 ### Work done this week
 
@@ -228,7 +228,7 @@ I found [this tutorial](https://youtu.be/kB1_qxNUi9Q?si=jVfv2G1p2XOlzeS0) that a
 
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
 
-## Week 9: November 5th to November 11th
+## Week 8: November 5th to November 11th
 ### Work done this week
 As discussed during the meeting, quite a few technical issues arose this week. Firstly, the Unreal project kept getting corrupted. 
 
@@ -246,7 +246,7 @@ It was also hard to coordinate and try to fix the files, as I was working on Nad
 After discussing with Sabine, we concluded that we will explore and troubleshoot Unreal Engine a bit more, give it the rest of the week, to see if we continue aiming for a finished prototype on that game engine. The frustrations of working with Unreal Engine seemed to potentially outweight the benefits, and we are considering moving the VR build to the Godot platform, as the production on that side of the team seems to flow well, and they have not been running into any major issues. We will give ourselves until next meeting to see how Unreal is shaping up, and weight the pros and cons of making the platform switch.
 
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
-## Week 10: November 12th to November 18th
+## Week 9: November 12th to November 18th
 ### Work done this week
 After some trouble shooting, we decided to move forward with Unreal Engine. The issue was being caused by Nanite, a shader optimizing tool in Unreal. We suspect that the VR version of it was causing some kind of crash, as deactivating it seems to be fixing the corruption issues. 
 
@@ -260,7 +260,7 @@ For next week, we will investigate possible causes for the lag in VR mode.
 I will be communicating with AbTeC gallery to be setting up a meeting to clarify our end goals. For the Unreal, we want to clarify which installations and interactions are going to be in the final build, as all the technical issues are making it increasingly difficult to mirror the Godot project. We want to make sure we focus on the right elements, especially considering the limited time we have left.
 
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
-## Week 11: November 19th to November 25th
+## Week 10: November 19th to November 25th
 ### Work done this week
 Most of the work done on my part has been in communications with the gallery this week. I have mostly been making sure that we have all the assets and artistic direction necessary to complete an "example gallery" for them. We are currently waiting on a response from them for the following questions:
 1. If room scale VR navigation is part of the desired experience, could we have access to the black box or another suitable space for prototyping and testing? Is there a specific headset to run this on?
@@ -279,7 +279,7 @@ For next week, we are hoping to fix some performance issues with the VR. We migh
 I will also be in charge of troubleshooting the widget, although I may need to coordinate with Nadia if further issues arise, as they are the only one that have access to the VR headset at the moment. What we will probably do is have them test it out while working on something else, and I will make the modifications accordingly. 
 
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
-## Week 12: November 26th to December 2nd
+## Week 11: November 26th to December 2nd
 ### Work done this week
 Nadia started off by fixing some of the lagging by removing extra assets (folliage and water), among other things. They also started blocking off the positionning of the new assets we had recieved.
 
@@ -305,7 +305,7 @@ We also made a few decisions on a few key elements, which we would either explor
 Generally, the word of order for next week is polishing. We are not supposed to be bringing in any new major features for the Unreal, mostly polishing what we already have. There is still some lag that can be worked on, and there is some troubleshooting that needs to be done concerning the interactions with the artist statments, which are not always triggering. 
 
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
-## Week 13: December 3rd to December 9th (and some extra work the following week)
+## Week 12: December 3rd to December 9th (and some extra work the following week)
 ### Work done this week
 ### Work done post "end of semester" showcase
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
