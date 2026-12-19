@@ -183,11 +183,13 @@ The Godot Web gallery would be the "accessible" option, which would most probabl
 
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
 
-## Week 7
+## Week 7: October 22nd to October 28th
+
+With midterms and deadlines around the corner
 
 I really didn't do much, so I am not too sure what to write this week. I was busy with midterms and other assignments. 
 
-## Week 8
+## Week 8: October 29th to November 4th
 
 ### Work done this week
 
@@ -217,4 +219,13 @@ I found [this tutorial](https://youtu.be/kB1_qxNUi9Q?si=jVfv2G1p2XOlzeS0) that a
 
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
 
-## Week 9
+## Week 9: November 5th to November 11th
+[Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
+## Week 10: November 12th to November 18th
+[Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
+## Week 11: November 19th to November 25th
+[Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
+## Week 12: November 26th to December 2nd
+[Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
+## Week 13: December 3rd to December 9th (and some extra work the following week)
+[Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
