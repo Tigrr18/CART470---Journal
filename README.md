@@ -307,5 +307,28 @@ Generally, the word of order for next week is polishing. We are not supposed to 
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
 ## Week 13: December 3rd to December 9th (and some extra work the following week)
 ### Work done this week
+Due to having a lot of exams coming up, I was mostly focusing on some visual polish and UI bugs for the week. Nadia was mostly taking care of optimization. We had decided that the showcase would be done on my laptop, since its the most powerful portable device that we had on hand.
+
+### The showcase disaster
+We got to school fairly early to get everything setup and run some final tests for the VR. We realized that my laptop's graphics card was not being recognized by the software, therefore completely blocking us from using it with the VR headset, as it requires the HDMI port to be plugged into a graphics card to be recognised by steamVR. The laptop was on Windows 11, which meant we could not make it work with Windows mixed reality. 
+
+We went to get another computer we had access to from TAG, but when importing the project, there was massive lag and delay that made anyone who would try it incredibly motion sick. A few other bugs also came out of the playtest, with most UI interactions not working consistently. 
+
 ### Work done post "end of semester" showcase
+
+Both Nadia and I were very disappointed in the final product that we had failed to show properly during the showcase. With permission from Skawenatti and Sabine, we continued working on the project for the following week.
+
+We explored different avenues for the causes of the lag. We got a more recent headset at the library Sandbox, which I took home, while Nadia was continuing to troubleshoot with the Samsung Odyssey. On my end, I ran into multiple technical difficulties due to having recently moved. 
+
+First off, before getting the headset, I had to go get my desktop from my old place, as I had not brought it back to my new appartment yet. Then, when I finally got everything set up, I realized that high-school me had not thought it through when building the pc, and I did not have a wifi card in the machine. Due to the layout (and lack of ethernet cables), I was unable to directly connect it to internet via ethernet cables, so I ordered a wifi USB key adapter, which came in the next day. 
+
+When the USB adapter came in, I tried setting it up, and started my  downloads of Unreal Engine, Diversion (for file sharing) and the project itself. About 10 minutes in, the wifi disconnected from my computer, and said "could not connect". I tried restarting my computer, unplugging and replugging, reinstalling the drivers within the small 5 mins period in which the wifi was connecting. I ran out of time to make the new headset work, as the next step was calling customer service for troubleshooting, or getting a new adapter. 
+
+Considering that, I focused on getting the UI interactions back working again, while Nadia figured out a fix for the headset, making it smoother than it's ever been. 
+
+### Redemption Showcase
+The redemption showcase went very well, with a few additional features in compared to the prototype we showed the week prior. Some elements that we added in were still not the most polished, such as a bug with the popup menu clicking multiple times,  most probably the result of a button debuff not being done properly. We also had some more issues with the video player, as Nadia had accidentally created it with local files. We got the local files fixed a little bit before the showcase, but could not figure out why the videos would not trigger to play. 
+
+Overall, this project has definitely been a learning experience. Working with Skawenatti and AbTeC gallery was really interesting, and I appreciated working on something so different than my usual work. I got extremely frustrated with working in VR and Unreal Engine, and I now know that I will be avoiding that combination of mediums in my next projects. 
+
 [Back to Top](https://github.com/Tigrr18/CART470---Journal/blob/main/README.md#cart470---journal)
