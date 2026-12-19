@@ -291,13 +291,13 @@ During the meeting with AbTeC, we established that we were not looking for an ex
 
 We also made a few decisions on a few key elements, which we would either explore more or forget about. For now:
 
-#### keep:
+#### Keep:
 - Try to make the artist text possible to copy/paste
 - Give recommendations on a headset to buy
 - Work on shakiness of the headset, possible to give a 1st person prototype if VR is not functionning properly. 1st person is currently working well as a "dev mode"
 - We are considering a toggle between point and click (teleporting around) vs joystick controls, but might continue with just joystick controls due to Skawennati wanting to have some creative control on any "teleporting" aspect due to the futuristic theme of it
 
-#### remove/forget about:
+#### Remove/forget about:
 - Teleporter between levels of the gallery will be discarded, for the same reasons as mentionned above: Skawennati wants to have control over the visual aspects ect, and we do not have time to coordinate properly about it. 
 - We will be doing the VR as a static, sitting down experience, meaning that we will forget about making everything room scaled and we will not move forward with physical location mapping. 
 - the "shooting of the indian act" interaction will not be integrated due to time constraints.
